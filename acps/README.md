@@ -4,7 +4,7 @@
 Zabbix 8.0 API catalog. No MCP.**
 
 - **Standalone connector:** [Ruiyi-Zhang-BUPT/zhangruiyi-felix-acps-connector-zabbix](https://github.com/Ruiyi-Zhang-BUPT/zhangruiyi-felix-acps-connector-zabbix)
-- **Official upstream fork (ACPs adaptation):** [Ruiyi-Zhang-BUPT/zabbix](https://github.com/Ruiyi-Zhang-BUPT/zabbix) — a GitHub fork of [zabbix/zabbix](https://github.com/zabbix/zabbix), forked from `master` at `5e24c5c12442a29eeedc7e09259284b983e87a5b`
+- **Official upstream fork (ACPs adaptation):** [Ruiyi-Zhang-BUPT/zabbix](https://github.com/Ruiyi-Zhang-BUPT/zabbix) — a GitHub fork of [zabbix/zabbix](https://github.com/zabbix/zabbix), forked from `master` at `5e24c5c12442a29eeedc7e09259284b983e87a5b`; adaptation commit `07c8772a72a02cae1642c7ee1b4d74efc8839bbc`
 - **Connector id:** `zabbix.acps` · **version:** `0.2.0`
 - **Manifest:** [`acps-connector.json`](acps-connector.json) (`acps-r-connector/v0.2`)
 - **ACPs entrypoint:** `zabbix_acps.connector:CONNECTOR`
@@ -188,6 +188,8 @@ PYTHONPATH=src:<acps-refactored>/src .venv/bin/python -m pytest -o addopts= -q
   audit verification and restart persistence probe.
 - [`docs/evidence/v0.2.0-acps-only.md`](docs/evidence/v0.2.0-acps-only.md) —
   verification that MCP was fully removed (code, dependency, CLI, config).
+- [`docs/evidence/fork-publication.md`](docs/evidence/fork-publication.md) —
+  official zabbix/zabbix fork link, base/adaptation commits and comparison proof.
 - [`docs/archive/mcp-bridge-v0.1.0/code-review.md`](docs/archive/mcp-bridge-v0.1.0/code-review.md) — v0.1.0
   two-axis review record (historical; its MCP findings were fixed before
   removal).
