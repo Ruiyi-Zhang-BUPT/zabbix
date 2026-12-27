@@ -1,3 +1,5 @@
+> **ACPs adaptation fork.** This repository is a GitHub fork of `zabbix/zabbix`; the upstream Zabbix tree is preserved. The self-developed ACPs-native adaptation (4A, RBAC, audit, wiki, 232-method API catalog; **no MCP**) lives in [`acps/`](acps/README.md). Fork base: `5e24c5c12442a29eeedc7e09259284b983e87a5b`. See [`ACPS_FORK.md`](ACPS_FORK.md) for provenance and scope.
+
 ![Zabbix logo](misc/images/docs/zabbix_logo.svg?raw=true)
 
 An enterprise-class, open-source distributed monitoring solution that’s designed to monitor the performance and availability of network devices, servers, services, and other IT resources.
